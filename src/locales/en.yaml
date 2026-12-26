@@ -229,7 +229,7 @@ projects:
 contact:
   h2: Contact Me
   language: German, English
-  location: Schönried, Switzerland
+  location: Switzerland
   workstyle: Primarily remote <i>(on-site meetings possible in Central Europe)</i>
   listing: >
     Listed with <a href="https://www.neue-digitale.com/partner" target="_blank">Neue Digitale Partners</a>
@@ -243,8 +243,6 @@ legal:
   h1: Impressum — Legal Notice
   p1: >
     <b>Simon Seyer</b><br />
-    Hubelstrasse 6<br />
-    3778 Schönried<br />
     Switzerland<br />
   dispute:
     h2: Online Dispute Resolution
